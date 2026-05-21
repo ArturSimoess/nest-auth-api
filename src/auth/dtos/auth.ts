@@ -8,3 +8,8 @@ export interface RegisterDto {
   password: string;
   email: string;
 }
+
+export interface ChangePasswordDto {
+  email: string;
+  newPassword: string;
+}
